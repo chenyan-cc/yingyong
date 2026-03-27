@@ -1,0 +1,5 @@
+{
+  "name": "US SMS Verification Hub",
+  "description": "A platform to manage US phone numbers and receive SMS verification codes for services like Claude.",
+  "requestFramePermissions": []
+}
